@@ -7,6 +7,7 @@ import sys
 import platform
 from datetime import datetime
 import io
+import time
 
 # Configurar encoding UTF-8 para Windows
 if sys.platform == 'win32':
@@ -23,7 +24,9 @@ def main():
     print("=" * 50)
     print("Docker esta funcionando corretamente!")
     print("=" * 50)
-
+    time.sleep(30)
+    print("30 segundos passados, finalizando o programa...")
+    print("=" * 50)
 if __name__ == "__main__":
     main()
 
